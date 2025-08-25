@@ -58,3 +58,20 @@ button:hover{
     background-color: red;
     color: white;
 }
+
+@media (min-width: 768px) {
+    .calculator {
+        max-width: 500px;
+    }
+
+    #display {
+        font-size: 2rem;
+        height: 70px;
+    }
+
+    button{
+        height: 70px;
+        font-size: 1.5rem;
+    }
+
+}
